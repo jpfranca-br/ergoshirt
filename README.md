@@ -2,6 +2,13 @@
 
 This project was developed as part of the *IoT for Digital Transformation* course in the **Master in Digital Transformation (MDT)** program at PUC-Rio. It explores an IoT-enabled t-shirt designed to assist in improving body posture, combining technology with practical health benefits.  
 
+## TL;DR
+
+- **What it is:** a proof of concept from PUC-Rio's IoT course. It's a t-shirt with sensors and an ESP32 that tracks body posture and shows it on a Blynk dashboard.
+- **See it:** the [demo video](video/demo.mp4), the [presentation](presentation/) and the [architecture](architecture/).
+- **Run it:** open `ergoshirt.ino` in the Arduino IDE with the ESP32 boards and the Blynk library installed. Replace each `<FILL_IN>` (Blynk template ID, template name and auth token, Wi-Fi name and password), then upload.
+- **Sensor holder:** the 3D-printable model is in `3dmodel/`.
+
 ## Project Overview  
 
 The repository includes:  
